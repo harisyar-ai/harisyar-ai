@@ -175,7 +175,7 @@ End-to-end ML research pipeline on real PakWheels listings — 13 models benchma
 
 **Stack:** LightGBM · SHAP · Scikit-Learn · Streamlit
 
-[![App](https://img.shields.io/badge/Live%20App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://pakistani-car-price-predictor.streamlit.app/) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/harisyar-ai/pakistani-car-price-predictor)
+[![App](https://img.shields.io/badge/Live%20App-2563EB?style=flat-square&logo=vercel&logoColor=white)](https://vehicle-price-valuation-app.vercel.app/) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/harisyar-ai/pakistani-car-price-predictor)
 
 </td>
 </tr>
