@@ -118,7 +118,7 @@ Independently developed full-stack platform for local government planning in Khy
 
 **Stack:** Flask · PostgreSQL · Groq LLM · Railway
 
-🔒 App & Repo locked — governmental confidentiality
+🔗 Live: [idbpm-kp](https://idbpm-kp-vercel-app.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
