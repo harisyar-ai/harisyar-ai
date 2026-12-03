@@ -153,7 +153,7 @@ Automatic payment verification for online selling — the customer pays through 
 
 **Stack:** Django · PostgreSQL · JazzCash · Easypaisa · Safepay
 
-🔒 Private client system
+🔗 Live: [markhorpromotions.com](https://markhorpromotions.com/)
 
 </td>
 </tr>
